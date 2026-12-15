@@ -1,5 +1,8 @@
 # lez-admin-authority
 
+> [!IMPORTANT]
+> This repository has moved into [lez-authority](https://github.com/mmlado/lez-authority), under [`lez-admin-authority/`](https://github.com/mmlado/lez-authority/tree/main/lez-admin-authority), with its history. Releases up to v0.2.0 stay here. From v0.3.0-alpha.1 on, it is released from lez-authority, at one version with lez-authority and lez-freeze-authority. It is archived and stays readable.
+
 [![CI](https://github.com/mmlado/lez-admin-authority/actions/workflows/ci.yml/badge.svg)](https://github.com/mmlado/lez-admin-authority/actions/workflows/ci.yml)
 [![Consumer build](https://github.com/mmlado/lez-admin-authority/actions/workflows/consumer-build.yml/badge.svg)](https://github.com/mmlado/lez-admin-authority/actions/workflows/consumer-build.yml)
 [![Audit](https://github.com/mmlado/lez-admin-authority/actions/workflows/audit.yml/badge.svg)](https://github.com/mmlado/lez-admin-authority/actions/workflows/audit.yml)
